@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+.container {
+    margin-top: 50px;
+}
+a, button {
+    display: block;
+    margin: 10px;
+    padding: 10px;
+    background: blue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+input, textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+}
